@@ -6,9 +6,9 @@
 
 **Black Friday 2026 deals and Cyber Monday 2026 deals for indie hackers, developers and AI builders, where every price is checked on the vendor's own page and dated.**
 
-[![Deals tracked](https://img.shields.io/badge/deals_tracked-164-blue)](#deals-by-category)
-[![Live now](https://img.shields.io/badge/live_now-116-brightgreen)](#-best-live-deals-right-now)
-[![Last checked](https://img.shields.io/badge/last_checked-2026--11--27-informational)](CHANGELOG.md)
+[![Deals tracked](https://img.shields.io/badge/deals_tracked-165-blue)](#deals-by-category)
+[![Live now](https://img.shields.io/badge/live_now-117-brightgreen)](#-best-live-deals-right-now)
+[![Last checked](https://img.shields.io/badge/last_checked-2026--11--29-informational)](CHANGELOG.md)
 [![Affiliate links](https://img.shields.io/badge/affiliate_links-0-success)](#disclaimer)
 [![Black Friday](https://img.shields.io/badge/Black_Friday-Nov_27_2026-black)](#-key-dates)
 [![License: CC0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
@@ -26,7 +26,7 @@
 [Top 5 picks](#-top-5-picks) · [Key dates](#-key-dates) · [Best live deals](#-best-live-deals-right-now) · [Stack builders](#-stack-builders) · [Legend](#legend) · [By category](#deals-by-category) · [Myth-busting](#-myth-busting) · [How we verify](#-how-we-verify) · [FAQ](#-faq) · [Contributing](#-contributing) · [Changelog](CHANGELOG.md)
 
 ## 🏆 Top 5 picks
-_Savings are worked out only from prices shown on the linked official page (checked 2026-11-27)._
+_Savings are worked out only from prices shown on the linked official page (checked 2026-11-29)._
 
 | # | Deal | Price | Saving | Why it's here |
 |---|---|---|---|---|
@@ -125,6 +125,7 @@ _Live or Early only, with deals that publish an end date listed first. Unverifie
 | **Plerdy** | Official /black-friday/ (Nov 14): LIVE. 50% off every yearly plan, first 12 months, then regular yearly; code plerdyBF2026. Printed first-year: Startup $10.50/mo ($126 instead of $252); Scale $21/mo ($252 instead of $504); Thrive $35/mo ($420 instead of $840). Enterprise cards also printed. Ends Dec 2, 2026, 11:59 pm PT / 2026-12-03 07:59:59 UTC. | Live as of Nov 14 2026 (started Nov 13 08:00 UTC); ends Dec 2 2026 11:59 pm PT / Dec 3 07:59:59 UTC | 2026-12-03 | 🟢 Live | [official](https://plerdy.com/black-friday/) | 2026-11-27 |
 | **Bimg AI** | Official /black-friday (Nov 5): 50% off first month (monthly), or 50% off first year and every annual renewal. Campaign Nov 3 – Dec 3 2026. Choose plan on pricing page; confirm discount at checkout. | Nov 3 – Dec 3 2026 | 2026-12-03 | 🟢 Live | [official](https://bimg.ai/black-friday) | 2026-11-27 |
 | **Internxt** | Official internxt.com/black-friday (Nov 23): still LIVE, ends December 3rd, 2026; discount auto at checkout. Official sale-page headline/FAQ this run print 85% off all Internxt plans (baseline was 87%). Official blog.internxt.com/black-friday-deals/ still prints both “87% off all our cloud storage plans” and “Internxt 2026 — 85% off…,” and still prints Essential 1TB from €1.29/month and lifetime from €247. Sale-page plan cards remain JS-opaque for euro totals. Quoted as printed; 85% vs 87% is a copy conflict, not marked worse without a worse printed euro total. | Sale ends Dec 3 2026 | 2026-12-03 | 🟢 Live | [official](https://internxt.com/black-friday) | 2026-11-25 |
+| **LumozAI** | Up to +40% bonus credits on pay-as-you-go top-ups (+15% on $10+, +25% on $25+, +35% on $50+, +40% on $100+; max $100 bonus per account, auto-applied, no code needed). 78+ image, video, audio, vision & LLM models on one balance, no subscription. | Through Dec 3, 2026 (11:59 PM PT) | 2026-12-03 | 🟢 Live | [official](https://lumozai.com/pricing) | 2026-11-29 |
 | **Deepvue** | Official /black-friday-2026 (Nov 23): still LIVE at $490/yr (was $990). Visible hero/FAQ now: “Join by December 4, 2026 at 11:59 PM ET to lock in $490/year and get both Masterclasses.” The Nov 12 masterclass VIP deadline is no longer in visible copy. Dollars unchanged. | $490 lock + visible masterclass bonus now to Dec 4, 2026 11:59 PM ET | 2026-12-04 | 🟢 Live | [official](https://deepvue.com/black-friday-2026/) | 2026-11-27 |
 | **Later (social scheduling)** | Official /black-friday-sale (Nov 5): 6 months free on new annual Growth or Scale (3 mo already in annual + 3 via code LATERBF26). Growth shown $37.50/mo billed yearly. New customers only; web checkout not iOS; no renewals/upgrades/monthly. | Nov 1 – Dec 4 2026 | 2026-12-04 | 🟢 Live | [official](https://later.com/black-friday-sale/) | 2026-11-27 |
 | **Recut** | Official getrecut.com (Nov 20): still a live $50-off one-time deal, same dollars. Copy this run: “Early Black Friday! Recut is $50 off until Dec 4”; “Black Friday is early!”; one-time “Black Friday $149 $99.” Also “Goes up to $149 on 12/5.” Footer: “Recut is $99 until December 4, then it goes back to $149.” Subscribe remains $19/month at the regular rate (deal is the one-time license). No coupon needed. | Ends Dec 4 / goes up to $149 on 12/5 | 2026-12-04 | 🟢 Live | [official](https://getrecut.com/) | 2026-11-27 |
@@ -244,6 +245,7 @@ Bundles built only from the verified live deals above.
 | **Vogoo AI** | Official /black-friday (Nov 16): still LIVE, 00:00 UTC Nov 3 – 23:59 UTC Nov 30 2026. Headline is now “Up to 60% OFF Yearly plans” (was 40% off yearly). Official yearly cards this run: Lite $19/mo / $228 billed yearly (Save $0 vs monthly); Pro $35/mo (monthly list $59) / $420 billed yearly (Save $288 vs monthly, on-page −41%); Ultra $65/mo (monthly list $129) / $780 billed yearly (on-page −50%). Page still mentions entering BLACKFRIDAY at checkout but also says the discount is included automatically. Monthly plans and credit packs are excluded. WORSE vs the Nov 5 official reading (Lite $6.45/mo reg $10.75; Pro $7.47/mo / $89.64 billed yearly, reg $12.45/$149.40). | Nov 3 – Nov 30 2026 UTC (still live; yearly dollars worsened vs Nov 5) | 2026-11-30 | 🟢 Live | [official](https://vogoo.ai/black-friday) | 2026-11-27 |
 | **SciFig** | Official /black-friday (Nov 3): Extra 20% off new subscription first month/year + upgrades/credit packs (auto, no code). Example Starter $80 first year (renews $100/yr). Page claims up to 52% total vs 12× monthly on Pro annual first year. | Through 1 Dec 2026 23:59 PT | 2026-12-01 | 🟢 Live | [official](https://scifig.ai/black-friday) | 2026-11-27 |
 | **Bimg AI** | Official /black-friday (Nov 5): 50% off first month (monthly), or 50% off first year and every annual renewal. Campaign Nov 3 – Dec 3 2026. Choose plan on pricing page; confirm discount at checkout. | Nov 3 – Dec 3 2026 | 2026-12-03 | 🟢 Live | [official](https://bimg.ai/black-friday) | 2026-11-27 |
+| **LumozAI** | Up to +40% bonus credits on pay-as-you-go top-ups (+15% on $10+, +25% on $25+, +35% on $50+, +40% on $100+; max $100 bonus per account, auto-applied, no code needed). 78+ image, video, audio, vision & LLM models on one balance, no subscription. | Through Dec 3, 2026 (11:59 PM PT) | 2026-12-03 | 🟢 Live | [official](https://lumozai.com/pricing) | 2026-11-29 |
 
 ### 🔒 VPN
 
