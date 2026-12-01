@@ -1,5 +1,16 @@
 [
   {
+    "category": "AI",
+    "service": "BriefPic",
+    "status": "Live",
+    "deal": "50% off the one-time Starter Pack with XMAS50. USD $3.99 to $1.99 before applicable tax. Includes 450 HD credits that never expire.",
+    "dates": "Dec 1–25, 2026",
+    "ends": "2026-12-25",
+    "link": "https://briefpic.app/en/trial",
+    "link_type": "official",
+    "last_checked": "2026-12-01"
+  },
+  {
     "category": "VPN",
     "service": "Surfshark",
     "status": "Live",
