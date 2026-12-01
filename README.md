@@ -6,9 +6,9 @@
 
 **Black Friday 2026 deals and Cyber Monday 2026 deals for indie hackers, developers and AI builders, where every price is checked on the vendor's own page and dated.**
 
-[![Deals tracked](https://img.shields.io/badge/deals_tracked-166-blue)](#deals-by-category)
-[![Live now](https://img.shields.io/badge/live_now-120-brightgreen)](#-best-live-deals-right-now)
-[![Last checked](https://img.shields.io/badge/last_checked-2026--11--30-informational)](CHANGELOG.md)
+[![Deals tracked](https://img.shields.io/badge/deals_tracked-167-blue)](#deals-by-category)
+[![Live now](https://img.shields.io/badge/live_now-121-brightgreen)](#-best-live-deals-right-now)
+[![Last checked](https://img.shields.io/badge/last_checked-2026--12--01-informational)](CHANGELOG.md)
 [![Affiliate links](https://img.shields.io/badge/affiliate_links-0-success)](#disclaimer)
 [![Black Friday](https://img.shields.io/badge/Black_Friday-Nov_27_2026-black)](#-key-dates)
 [![License: CC0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
@@ -26,7 +26,7 @@
 [Top 5 picks](#-top-5-picks) · [Key dates](#-key-dates) · [Best live deals](#-best-live-deals-right-now) · [Stack builders](#-stack-builders) · [Legend](#legend) · [By category](#deals-by-category) · [Myth-busting](#-myth-busting) · [How we verify](#-how-we-verify) · [FAQ](#-faq) · [Contributing](#-contributing) · [Changelog](CHANGELOG.md)
 
 ## 🏆 Top 5 picks
-_Savings are worked out only from prices shown on the linked official page (checked 2026-11-30)._
+_Savings are worked out only from prices shown on the linked official page (checked 2026-12-01)._
 
 | # | Deal | Price | Saving | Why it's here |
 |---|---|---|---|---|
@@ -148,6 +148,7 @@ _Live or Early only, with deals that publish an end date listed first. Unverifie
 | **NordPass** | Official /black-friday (Nov 7 WebFetch): live until Dec 9. FAQ up to 50% OFF annual Personal + 3 extra months. USD cards JS-opaque this run. Business BF20OFF 20%. | Oct 21 - Dec 9 2026 | 2026-12-09 | 🟢 Live | [official](https://nordpass.com/black-friday/) | 2026-11-23 |
 | **Hostinger** | Official BF (Nov 7): web hosting from $1.99/mo (85% off); VPS from $6.49/mo (67% off); .com $0.01 1st yr; no code. Oct 19–Dec 14 2026. | Oct 19 - Dec 14 2026 | 2026-12-14 | 🟢 Live | [official](https://www.hostinger.com/black-friday) | 2026-11-30 |
 | **MailerLite** | Official /black-friday-deal (Nov 20): NEW LIVE (the Nov 17 14:00 UTC start has passed). Title “Black Lite Friday: 26% off annual plans with LITEFRIDAY26.” Comfort from $107/year (was $144/year); Power from $222/year (was $300/year). Code LITEFRIDAY26 must be used at checkout. FAQ: buy annual Power or Comfort, or upgrade an existing annual plan, between November 17 and December 18, 2026. Sale runs November 17, 2026, 14:00 UTC to December 18, 2026, 16:00 UTC. Countdown countdownTimer('2026-12-18T16:00:00+00:00'). Discount is not applied automatically. | November 17, 2026 14:00 UTC – December 18, 2026 16:00 UTC (countdown 2026-12-18T16:00:00+00:00) | 2026-12-18 | 🟢 Live | [official](https://www.mailerlite.com/black-friday-deal) | 2026-11-30 |
+| **BriefPic** | 50% off the one-time Starter Pack with XMAS50. USD $3.99 to $1.99 before applicable tax. Includes 450 HD credits that never expire. | Dec 1–25, 2026 | 2026-12-25 | 🟢 Live | [official](https://briefpic.app/en/trial) | 2026-12-01 |
 | **Scrollsequence** | Official BFCM page (Nov 24): NEW LIVE. Official “50% Off All Plans,” code BFCM2026, “Valid from 24th of November up to 31st of December 2026.” Window has started. Sale dollars are not printed and are not invented. | Valid from 24th of November up to 31st of December 2026 | 2026-12-31 | 🟢 Live | [official](https://beta.scrollsequence.com/black-friday-cyber-monday-deals) | 2026-11-30 |
 | **Surfshark** | Official pricing (Nov 7): One 'Black Friday deal' $2.49/mo +3 mo ($67.23 first 27 mo); Starter $2.49/mo ($67.23); One+ $3.99/mo ($107.73). Save 90%/83%. | Live by Oct 12 2026; 2025 ran to Dec 1 | not stated | 🟢 Live | [official](https://surfshark.com/pricing) | 2026-11-30 |
 | **ExpressVPN** | Official /pricing (Nov 20, USD): LIVE “Black Friday Sale ends soon! Save up to 81% on VPN protection.” Homepage: “Black Friday is live! Get up to 80% off.” 2-yr+4-mo: Basic $2.79/mo, billed $78.12 first 28 months, renews $99.95 annually, Save 81%; Advanced $3.99/mo, $111.72 first 28 months, renews $119.95 annually, Save 76%; Express Pro $6.99/mo, $195.72 first 28 months, renews $199.95 annually, Save 69%. No official end date (“ends soon” is not a date). Fortify 15% was not on these official pages. Was Early Access Basic $2.99/$83.72, Advanced $4.19/$117.32, Pro $7.19/$201.32. Last year's (2025) final week $2.44/mo | Live BF label this run; official end date not printed | not stated | 🟢 Live | [official](https://www.expressvpn.com/pricing) | 2026-11-30 |
@@ -215,6 +216,7 @@ Bundles built only from the verified live deals above.
 
 | Service | Deal | Dates | Ends | Status | Link | Checked |
 |---|---|---|---|---|---|---|
+| **BriefPic** | 50% off the one-time Starter Pack with XMAS50. USD $3.99 to $1.99 before applicable tax. Includes 450 HD credits that never expire. | Dec 1–25, 2026 | 2026-12-25 | 🟢 Live | [official](https://briefpic.app/en/trial) | 2026-12-01 |
 | **ElevenLabs** | Official join.elevenlabs.io/bfcm and /bfcm/terms (Nov 17): LIVE after the official start of 3:00 a.m. ET, Nov 16, 2026. Title “Black Friday & Cyber Monday: up to 55% off ElevenLabs plans.” Visible “Get the offer” / “Offer ends in” countdown. Offer Period 3:00 a.m. ET, Nov 16, 2026 through 11:59 p.m. ET, Dec 01, 2026. Creator annual $99 for the first 12 months (55% off regular $220) for New and Upgrading Subscribers; also printed $8.25/mo billed yearly. Pro annual $445.50 first 12 months (55% off regular $990); also printed $37.13/mo billed yearly. Pro monthly-to-annual $495 first 12 months (50% off $990) for users on an active Pro monthly subscription who switch during the Offer Period. First term only; renews at regular annual. Direct elevenlabs.io only. | Live as of Nov 16 2026 3:00 a.m. ET; through 11:59 p.m. ET Dec 01, 2026 | 2026-12-01 | 🟢 Live | [official](https://join.elevenlabs.io/bfcm) | 2026-11-30 |
 | **Sintra AI** | Official pricing sale (Nov 3; not BF-labelled): 1-mo Save 50% $48.50/mo (was $97); 3-mo Save 60% $23.60/mo (was $59); 12-mo Save 70% $15.60/mo (was $52). 250 credits/mo; 14-day money-back | Live by Oct 30 2026; end not stated on page | not stated | 🟢 Live | [official](https://sintra.ai/pricing) | 2026-11-30 |
 | **Scalenut** | Official /pricing (Nov 11): still a live Limited Offer, but worse than the Nov 10 Early Access row. The 65% off annual + 3X limits offer (Starter $21 / Plus $31 / Professional $70) is gone. Now 60% off annual + double limits: Starter $24/mo (was $59); Plus $36/mo (was $89); Professional $80/mo (was $199); billed annually, labelled “Limited Offer”. Monthly stays full price. A leftover FAQ still says a Black Friday deal will start on 19 November (60% off for life + 3X) — that is not what the live cards show. End not stated. | Limited Offer live as of Nov 11 2026 (Early Access 65%/3X gone); end not stated | not stated | 🟢 Live | [official](https://scalenut.com/pricing) | 2026-11-30 |
