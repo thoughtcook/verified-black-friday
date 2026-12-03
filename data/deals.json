@@ -1824,5 +1824,16 @@
     "link": "https://hazeover.com/buynow.html",
     "link_type": "official",
     "last_checked": "2026-11-30"
+  },
+  {
+    "category": "SaaS",
+    "service": "Taskade",
+    "status": "Live",
+    "deal": "Official www.taskade.com/pricing (Dec 3): LIVE promo banner. Visible: Copy code CYBER: 30% off the first year of a yearly plan for new subscribers, ends December 31. Type code CYBER at checkout on a yearly plan. New subscribers only. Official Pro list on /pricing: $10/month billed annually ($120/year billed today for 1 year). Example first-year total on Pro yearly after 30% off: $84 (30% off the printed $120 yearly total). Max monthly also qualifies (official $70 minimum). Monthly Starter, Pro, and Business do not qualify. Enterprise and one-time license excluded. Vendor submission (Taskade).",
+    "dates": "Live as of Dec 3 2026; banner ends December 31",
+    "ends": "2026-12-31",
+    "link": "https://www.taskade.com/pricing",
+    "link_type": "official",
+    "last_checked": "2026-12-03"
   }
 ]
