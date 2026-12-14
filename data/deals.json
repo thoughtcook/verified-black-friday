@@ -1824,5 +1824,16 @@
     "link": "https://hazeover.com/buynow.html",
     "link_type": "official",
     "last_checked": "2026-11-30"
+  },
+  {
+    "category": "Mac/Dev",
+    "service": "BabaPic",
+    "status": "Live",
+    "deal": "Official babapic.cc/buy (Dec 14): Christmas sale, 50% off Pro with code BABAPIC2026 - $9.50 once (was $19.00), one-time purchase for up to 3 Macs. Native Mac app to batch-compress, convert, resize and rename images locally; free version processes 30 images/day. Vendor submission.",
+    "dates": "Christmas sale live Dec 14 2026; ends Dec 31 2026",
+    "ends": "2026-12-31",
+    "link": "https://www.babapic.cc/buy/",
+    "link_type": "official",
+    "last_checked": "2026-12-14"
   }
 ]
