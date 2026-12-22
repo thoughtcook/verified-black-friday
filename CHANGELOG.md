@@ -1,6 +1,6 @@
 ## 2026-12-03
 
-- **NEW Live (vendor submission):** Taskade — official [www.taskade.com/pricing](https://www.taskade.com/pricing) (Dec 3). Promo banner: code **CYBER**, **30% off the first year** of a yearly plan for **new subscribers**, ends **December 31**. Type CYBER at checkout. Official Pro list: **$10/mo** billed annually (**$120/year**). Example Pro yearly first year after 30% off: **$84**. Submitted by Taskade (TASKCADE INC.).
+- **NEW Live (vendor submission):** Taskade — official [www.taskade.com/pricing](https://www.taskade.com/pricing) (Dec 3). Promo banner: code **CYBER**, **30% off the first year** of a yearly plan for **new subscribers**, ends **December 31**. Type CYBER at checkout. Yearly Starter, Pro, Business and Max plans qualify. Submitted by Taskade (TASKCADE INC.).
 
 ## 2026-11-30 (evening America/New_York)
 
