@@ -3,7 +3,7 @@
 import csv, json, re, sys, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 d = json.load(open(R/'data/deals.json')); errs = []
-STATUS = {'Live','Early','Not yet','Unverified','Never discounts'}
+STATUS = {'Live','Early','Ended','Not yet','Unverified','Never discounts'}  # 'Ended' = archived 2026 BF/CM deal (seasonal hibernation)
 REQ = ['category','service','status','deal','dates','ends','link','link_type','last_checked']
 BANNED = re.compile(r'(ref=|aff|affiliate|utm_|irclickid|clickid|partner=)', re.I)
 for i, o in enumerate(d):

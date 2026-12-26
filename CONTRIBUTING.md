@@ -1,5 +1,7 @@
 # Contributing
 
+> **❄️ 2026 submissions are closed.** Black Friday / Cyber Monday 2026 has ended and this list is archived as a verified 2026 price reference. Submissions reopen in late October 2027 for Black Friday 2027.
+
 Thanks for helping keep this list honest. Rules:
 
 1. **Official link required.** Link the vendor's own pricing/BF page or official coupon URL. News or deal-site links alone go in as 🟠 Unverified.
@@ -10,5 +12,5 @@ Thanks for helping keep this list honest. Rules:
 6. Last year's prices must be prefixed "Last year's (2025)".
 7. Vendors may submit their own deals; disclose it in the PR.
 
-Status values: `Live`, `Early`, `Not yet`, `Unverified`, `Never discounts`.
+Status values: `Live`, `Early`, `Ended`, `Not yet`, `Unverified`, `Never discounts`. `Ended` marks a 2026 deal that was Live or Early and is now archived.
 8. Price changes go in CHANGELOG.md with the date and source.

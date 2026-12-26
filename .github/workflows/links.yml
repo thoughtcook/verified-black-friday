@@ -1,6 +1,8 @@
 name: Link check
 on:
-  schedule: [{cron: '0 2 * * 1'}]
+  # Weekly schedule paused for seasonal hibernation after BF/CM 2026 (archived 2026-12-26).
+  # Re-enable in late October 2027 by restoring: schedule: [{cron: '0 2 * * 1'}]
+  # schedule: [{cron: '0 2 * * 1'}]
   workflow_dispatch:
 jobs:
   lychee:

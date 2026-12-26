@@ -7,7 +7,7 @@
 **Black Friday 2026 deals and Cyber Monday 2026 deals for indie hackers, developers and AI builders, where every price is checked on the vendor's own page and dated.**
 
 [![Deals tracked](https://img.shields.io/badge/deals_tracked-{{N}}-blue)](#deals-by-category)
-[![Live now](https://img.shields.io/badge/live_now-{{LIVE}}-brightgreen)](#-best-live-deals-right-now)
+[![Status](https://img.shields.io/badge/status-2026_archived-lightgrey)](#-2026-deals-archived)
 [![Last checked](https://img.shields.io/badge/last_checked-{{CHECKED_BADGE}}-informational)](CHANGELOG.md)
 [![Affiliate links](https://img.shields.io/badge/affiliate_links-0-success)](#disclaimer)
 [![Black Friday](https://img.shields.io/badge/Black_Friday-Nov_27_2026-black)](#-key-dates)
@@ -18,12 +18,17 @@
 
 </div>
 
+> [!IMPORTANT]
+> **❄️ 2026 Black Friday / Cyber Monday has ended. This list is archived for seasonal hibernation (archived 2026-12-26).**
+> Every 2026 deal that was 🟢 Live or 🟡 Early is now marked ⚫ **Ended**. The verified 2026 prices, offers and official links are kept unchanged as a **verified 2026 price reference**. They are no longer current offers, so check the vendor's site before buying.
+> **Submissions and verification reopen in late October 2027** for Black Friday 2027. The weekly broken-link check is paused until then.
+
 > **No invented prices. No affiliate links. No 2025 deals dressed up as new.** If we couldn't confirm a deal, the list says so.
 >
 > ⭐ **Star this repo to get notified.** Deals are rechecked daily from Oct 21 through Dec 2, with full rechecks every Monday and Thursday and every day from Nov 20.
 
 ## Contents
-[Top 5 picks](#-top-5-picks) · [Key dates](#-key-dates) · [Best live deals](#-best-live-deals-right-now) · [Stack builders](#-stack-builders) · [Legend](#legend) · [By category](#deals-by-category) · [Myth-busting](#-myth-busting) · [How we verify](#-how-we-verify) · [FAQ](#-faq) · [Contributing](#-contributing) · [Changelog](CHANGELOG.md)
+[Top 5 picks](#-top-5-picks) · [Key dates](#-key-dates) · [2026 deals (archived)](#-2026-deals-archived) · [Stack builders](#-stack-builders) · [Legend](#legend) · [By category](#deals-by-category) · [Myth-busting](#-myth-busting) · [How we verify](#-how-we-verify) · [FAQ](#-faq) · [Contributing](#-contributing) · [Changelog](CHANGELOG.md)
 
 ## 🏆 Top 5 picks
 _Savings are worked out only from prices shown on the linked official page (checked {{CHECKED}})._
@@ -61,12 +66,12 @@ _Savings are worked out only from prices shown on the linked official page (chec
 
 A live countdown is on the [website](https://thoughtcook.github.io/verified-black-friday/).
 
-## ⭐ Best live deals right now
-_Live or Early only, with deals that publish an end date listed first. Unverified deals never appear here._
+## 📦 2026 deals (archived)
+_The 2026 Black Friday / Cyber Monday season has ended. These are the deals that were Live or Early in 2026, now marked ⚫ Ended and kept as a verified 2026 price reference. Deals that published an end date are listed first._
 
 {{LIVE_TABLE}}
 ## 🧱 Stack builders
-Bundles built only from the verified live deals above.
+Bundles built from the verified 2026 deals above. **2026 prices, archived: these offers have ended.**
 
 | Stack | Pieces | Verified prices |
 |---|---|---|
@@ -81,6 +86,7 @@ Bundles built only from the verified live deals above.
 |---|---|
 | 🟢 Live | The 2026 Black Friday or Cyber Monday deal is live |
 | 🟡 Early | An early 2026 deal is live; the main sale could be better |
+| ⚫ Ended | The 2026 deal has ended. The verified 2026 price and link are kept as a historical reference |
 | ⚪ Not yet | No 2026 deal yet. Any price shown is **last year's (2025)**, for reference only |
 | 🟠 Unverified | Reported by a third party but **not** shown on the official page |
 | ⛔ Never discounts | The vendor says it doesn't run seasonal sales |
@@ -102,7 +108,7 @@ Bundles built only from the verified live deals above.
 4. Prices are copied from the source, never estimated. Savings are simple arithmetic on official prices.
 5. Last year's prices always start with **"Last year's (2025)"**.
 6. There are zero affiliate or referral links.
-7. A weekly GitHub Action checks every link and validates the data schema.
+7. A GitHub Action validates the data schema. The weekly broken-link check is paused during the off-season hibernation and will be re-enabled in late October 2027.
 
 ## ❓ FAQ
 **Why isn't X on the list?** Either it has no 2026 deal yet or we couldn't verify one. [Suggest it](https://github.com/thoughtcook/verified-black-friday/issues/new?template=submit-deal.yml) with an official link.
@@ -113,7 +119,7 @@ Bundles built only from the verified live deals above.
 **Why do some rows show 2025 prices?** To show what to expect. They're always labelled "Last year's (2025)".
 
 ## 🤝 Contributing
-Use the [deal form](https://github.com/thoughtcook/verified-black-friday/issues/new?template=submit-deal.yml) or open a PR. An **official vendor link is required**. Edit `data/deals.json`, then run `python3 scripts/build.py`. See [CONTRIBUTING.md](CONTRIBUTING.md).
+**2026 submissions are closed until late October 2027.** Use the [deal form](https://github.com/thoughtcook/verified-black-friday/issues/new?template=submit-deal.yml) or open a PR. An **official vendor link is required**. Edit `data/deals.json`, then run `python3 scripts/build.py`. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Disclaimer
 Not affiliated with any vendor listed. Prices and terms change without notice, and regional prices and taxes vary, so always confirm on the vendor's site before you buy. There are no affiliate links. The data is CC0.

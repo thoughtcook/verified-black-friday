@@ -3,6 +3,10 @@ description: Suggest a Black Friday / Cyber Monday 2026 deal
 title: "[Deal] <Service> – <discount>"
 labels: ["deal-submission"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **❄️ 2026 submissions are closed.** Black Friday / Cyber Monday 2026 has ended and this list is archived as a verified 2026 price reference. Submissions reopen in late October 2027 for Black Friday 2027.
   - type: input
     id: service
     attributes: {label: Service / product}
