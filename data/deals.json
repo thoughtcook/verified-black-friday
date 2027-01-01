@@ -1830,8 +1830,8 @@
     "service": "Lidnight",
     "status": "Live",
     "deal": "Official lidnight.app/en/buy (Jan 1): New Year sale, 50% off the one-time license — $5.00 once (was $9.99; 3-Mac $7.50, was $14.99). Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. No code needed. The discount applies automatically. Vendor submission.",
-    "dates": "New Year sale live Jan 1, 2027; ends Jan 16, 2027",
-    "ends": "2027-01-16",
+    "dates": "New Year sale live Jan 1, 2027; ends midnight Pacific, Jan 15, 2027",
+    "ends": "2027-01-15",
     "link": "https://lidnight.app/en/buy/",
     "link_type": "official",
     "last_checked": "2027-01-01"
